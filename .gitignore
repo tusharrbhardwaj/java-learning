@@ -1,0 +1,14 @@
+# Java compiled files
+*.class
+bin/
+
+# Eclipse
+.metadata/
+.settings/
+
+# macOS
+.DS_Store
+
+# IntelliJ
+.idea/
+*.iml
