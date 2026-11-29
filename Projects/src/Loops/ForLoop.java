@@ -19,6 +19,15 @@ public abstract class ForLoop {
 				System.out.println(i);
 			}
 		}
+		
+		
+		// PROGRAM TO PRINT FIRST N ODD NUMBERS
+		System.out.print("Enter 'n' to print first n odd number : ");
+		int n = scan.nextInt();
+		System.out.printf("First %d odd numbers are : \n",n);
+		for (int i = 0; i<n; i++) {
+			System.out.println(2*i+1);
+		}
 
 	}
 
