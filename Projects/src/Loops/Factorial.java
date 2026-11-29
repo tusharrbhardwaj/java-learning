@@ -17,6 +17,13 @@ public abstract class Factorial {
 			factorial *= i;
 		}
 		
+		// same thing using while loop
+		int i = 1;
+		while(i<=num) {
+			factorial *= i;
+			i++;
+		}
+		
 		System.out.printf("Factorial for %d is %d", num, factorial);
 
 	}
